@@ -49,8 +49,14 @@ export default async function EntryPage({ params }: PageProps<"/[kind]/[slug]">)
       </header>
 
       {entry.preview && (
-        <div className="mb-6 aspect-video overflow-hidden rounded-xl border bg-muted">
-          <PreviewMedia src={entry.preview} alt={`Aperçu de ${entry.title}`} controls />
+        <div className="mb-6 flex justify-center overflow-hidden rounded-xl border bg-muted">
+          {/* Hauteur plafonnée : les aperçus verticaux (9:16) restent entiers. */}
+          <PreviewMedia
+            src={entry.preview}
+            alt={`Aperçu de ${entry.title}`}
+            controls
+            className="max-h-[70vh] w-auto max-w-full object-contain"
+          />
         </div>
       )}
 

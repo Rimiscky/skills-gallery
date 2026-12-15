@@ -90,8 +90,8 @@ export function Gallery({ entries, showKind = false }: { entries: Entry[]; showK
               className="group relative flex flex-col overflow-hidden rounded-xl border bg-card transition-shadow focus-within:ring-2 focus-within:ring-ring hover:shadow-lg"
             >
               {entry.preview && (
-                <div className="aspect-video overflow-hidden border-b bg-muted">
-                  <PreviewMedia src={entry.preview} alt={`Aperçu de ${entry.title}`} />
+                <div className="aspect-[4/3] overflow-hidden border-b bg-muted">
+                  <PreviewMedia src={entry.preview} alt={`Aperçu de ${entry.title}`} className="object-contain" />
                 </div>
               )}
               <div className="flex flex-1 flex-col p-4">
