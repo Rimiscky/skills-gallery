@@ -5,7 +5,7 @@ import { notFound } from "next/navigation"
 import { CopyButton } from "@/components/copy-button"
 import { PreviewMedia } from "@/components/preview-media"
 import { PromptText } from "@/components/prompt-text"
-import { getEntries, getEntry, isKind, KINDS } from "@/lib/content"
+import { getEntries, getEntry, isKind, KINDS, variantText } from "@/lib/content"
 
 const REPO = "https://github.com/Rimiscky/skills-gallery/blob/main"
 
@@ -63,6 +63,36 @@ export default async function EntryPage({ params }: PageProps<"/[kind]/[slug]">)
       )}
 
       <PromptText text={entry.body} />
+
+      {entry.variants.length > 0 && (
+        <section className="mt-8">
+          <h2 className="mb-1 font-medium">Variantes</h2>
+          <p className="mb-3 text-sm text-muted-foreground">
+            Chaque bouton copie le prompt ci-dessus suivi des consignes propres au logiciel.
+          </p>
+          <ul className="grid gap-3 sm:grid-cols-2">
+            {entry.variants.map((variant) => (
+              <li key={variant.slug} className="flex flex-col rounded-xl border bg-card p-4">
+                <h3 className="font-medium">{variant.label}</h3>
+                <p className="mt-1 mb-4 text-sm text-muted-foreground">{variant.description}</p>
+                <details className="mb-4 text-sm">
+                  <summary className="cursor-pointer text-muted-foreground hover:text-foreground">
+                    Voir les consignes ajoutées
+                  </summary>
+                  <div className="mt-3">
+                    <PromptText text={variant.addon} />
+                  </div>
+                </details>
+                <CopyButton
+                  text={variantText(entry, variant)}
+                  label={`Copier pour ${variant.label}`}
+                  className="mt-auto self-start"
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {entry.notes && (
         <section className="mt-8">

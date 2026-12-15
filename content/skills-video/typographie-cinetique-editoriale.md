@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: vertical
 duration: 25
 tags: [typographie, voix off, conseil, vertical]
+variants: [after-effects]
 preview: /previews/typographie-cinetique-editoriale.mp4
 updated: 2026-12-15
 notes: |

@@ -51,8 +51,18 @@ export type Entry = {
   notes?: string
   /** Date de mise à jour au format AAAA-MM-JJ. */
   updated?: string
+  /** Variantes du prompt (After Effects, Premiere Pro…), définies dans content/_variantes/. */
+  variants: Variant[]
   /** Texte copié par le bouton. */
   body: string
+}
+
+export type Variant = {
+  slug: string
+  label: string
+  description: string
+  /** Bloc ajouté à la fin du texte de la fiche quand on copie cette variante. */
+  addon: string
 }
 
 const CONTENT_DIR = path.join(process.cwd(), "content")
@@ -65,6 +75,27 @@ function asString(value: unknown, field: string, file: string, required = false)
   // YAML transforme 2026-12-15 en Date : on la remet en texte.
   if (value instanceof Date) return value.toISOString().slice(0, 10)
   return String(value)
+}
+
+const VARIANTS_DIR = path.join(CONTENT_DIR, "_variantes")
+
+function readVariant(slug: string, file: string): Variant {
+  const source = path.join(VARIANTS_DIR, `${slug}.md`)
+  if (!fs.existsSync(source)) {
+    throw new Error(`${file} : la variante « ${slug} » n'existe pas dans content/_variantes/.`)
+  }
+  const { data, content } = matter(fs.readFileSync(source, "utf8"))
+  return {
+    slug,
+    label: asString(data.label, "label", `content/_variantes/${slug}.md`, true)!,
+    description: asString(data.description, "description", source) ?? "",
+    addon: content.trim(),
+  }
+}
+
+/** Texte complet d'une variante : le prompt de la fiche suivi du bloc de la variante. */
+export function variantText(entry: Pick<Entry, "body">, variant: Variant) {
+  return `${entry.body}\n\n${variant.addon}`
 }
 
 function readKind(kind: Kind): Entry[] {
@@ -97,6 +128,9 @@ function readKind(kind: Kind): Entry[] {
         preview: asString(data.preview, "preview", file),
         notes: asString(data.notes, "notes", file),
         updated: asString(data.updated, "updated", file),
+        variants: (Array.isArray(data.variants) ? data.variants.map(String) : []).map((slug) =>
+          readVariant(slug, file),
+        ),
         body: content.trim(),
       }
     })

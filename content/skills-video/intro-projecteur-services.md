@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: vertical
 duration: 9
 tags: [intro, logo, révélation, vertical]
+variants: [after-effects]
 preview: /previews/intro-projecteur-services.mp4
 updated: 2026-12-15
 notes: |

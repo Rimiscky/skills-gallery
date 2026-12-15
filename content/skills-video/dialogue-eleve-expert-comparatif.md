@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: vertical
 duration: 50
 tags: [comparatif, dialogue, sous-titres, vertical]
+variants: [after-effects]
 preview: /previews/dialogue-eleve-expert-comparatif.mp4
 updated: 2026-12-15
 notes: |

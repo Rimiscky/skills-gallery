@@ -6,6 +6,7 @@ tool: Claude pour le plan de tournage, puis caméra ou générateur vidéo (Veo,
 format: horizontal
 duration: 20
 tags: [film de marque, école, communauté, montage rapide]
+variants: [premiere-pro]
 preview: /previews/film-campus-motif-recurrent.mp4
 updated: 2026-12-15
 notes: |

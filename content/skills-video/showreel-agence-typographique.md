@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: vertical
 duration: 30
 tags: [agence, showreel, typographie, chiffres]
+variants: [after-effects]
 preview: /previews/showreel-agence-typographique.mp4
 updated: 2026-12-15
 notes: |

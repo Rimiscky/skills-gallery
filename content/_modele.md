@@ -8,6 +8,7 @@ tool: Veo 3                         # outil ou modèle visé (facultatif)
 format: vertical                    # vertical, horizontal ou carré (facultatif, skills vidéo)
 duration: 30                        # durée en secondes de la vidéo produite (facultatif)
 tags: [exemple, cinématique]
+variants: [after-effects]           # variantes de content/_variantes/ à proposer (facultatif)
 preview: /previews/mon-apercu.mp4   # image ou vidéo dans public/previews/ (facultatif)
 updated: 2026-12-15                 # les fiches les plus récentes s'affichent en premier
 notes: |

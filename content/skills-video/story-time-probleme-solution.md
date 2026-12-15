@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: vertical
 duration: 90
 tags: [storytelling, freelance, voix off, vertical]
+variants: [after-effects, premiere-pro]
 preview: /previews/story-time-probleme-solution.mp4
 updated: 2026-12-15
 notes: |

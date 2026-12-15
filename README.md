@@ -27,6 +27,7 @@ Le plus simple est de copier [`content/_modele.md`](content/_modele.md). L'en-t�
 | `tool` | non | Outil ou modèle visé : Veo 3, Kling, Sora, Claude… |
 | `format` | non | `vertical`, `horizontal` ou `carré` : affiché sur la carte, sert au filtre par format |
 | `duration` | non | Durée de la vidéo produite, en secondes |
+| `variants` | non | Liste de variantes de `content/_variantes/` (`after-effects`, `premiere-pro`) : chacune ajoute un bouton qui copie le prompt suivi de ses consignes |
 | `tags` | non | Liste de mots-clés, aussi utilisés par la recherche |
 | `preview` | non | Image ou vidéo d'aperçu (`/previews/x.mp4` dans `public/`, ou une URL) |
 | `notes` | non | Conseils affichés sous le texte, non copiés |

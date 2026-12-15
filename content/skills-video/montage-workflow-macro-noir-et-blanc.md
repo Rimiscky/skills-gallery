@@ -6,6 +6,7 @@ tool: Claude pour le plan de tournage, puis téléphone ou générateur vidéo (
 format: horizontal
 duration: 10
 tags: [b-roll, macro, coulisses, montage rapide]
+variants: [premiere-pro]
 preview: /previews/montage-workflow-macro-noir-et-blanc.mp4
 updated: 2026-12-15
 notes: |

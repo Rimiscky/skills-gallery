@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: horizontal
 duration: 30
 tags: [saas, illustration, storytelling, horizontal]
+variants: [after-effects]
 preview: /previews/pub-saas-histoire-illustree.mp4
 updated: 2026-12-15
 notes: |

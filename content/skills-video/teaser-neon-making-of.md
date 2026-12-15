@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: vertical
 duration: 20
 tags: [teaser, néon, données, making-of, vertical]
+variants: [after-effects]
 preview: /previews/teaser-neon-making-of.mp4
 updated: 2026-12-15
 notes: |

@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: horizontal
 duration: 55
 tags: [lancement, plateforme, interface, horizontal]
+variants: [after-effects, premiere-pro]
 preview: /previews/film-lancement-plateforme.mp4
 updated: 2026-12-15
 notes: |

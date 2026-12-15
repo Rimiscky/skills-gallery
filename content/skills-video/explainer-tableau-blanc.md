@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: vertical
 duration: 60
 tags: [pédagogie, analogie, dessin, vertical]
+variants: [after-effects]
 preview: /previews/explainer-tableau-blanc.mp4
 updated: 2026-12-15
 notes: |

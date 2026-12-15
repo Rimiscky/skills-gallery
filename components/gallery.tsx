@@ -78,7 +78,7 @@ export function Gallery({ entries, showKind = false }: { entries: Entry[]; showK
       if (format && entry.format !== format) return false
       if (!q) return true
       const haystack = normalize(
-        [entry.title, entry.description, entry.category, entry.tool ?? "", entry.format ?? "", ...entry.tags, entry.body].join(" "),
+        [entry.title, entry.description, entry.category, entry.tool ?? "", entry.format ?? "", ...entry.variants.map((v) => v.label), ...entry.tags, entry.body].join(" "),
       )
       return q.split(/\s+/).every((word) => haystack.includes(word))
     })
@@ -142,6 +142,11 @@ export function Gallery({ entries, showKind = false }: { entries: Entry[]; showK
                     </span>
                   )}
                   {entry.tool && <span className="text-muted-foreground">· {entry.tool}</span>}
+                  {entry.variants.map((variant) => (
+                    <span key={variant.slug} className="rounded-full border border-dashed px-2 py-0.5 text-muted-foreground">
+                      {variant.label}
+                    </span>
+                  ))}
                 </div>
                 <h2 className="font-medium">
                   {/* Lien étiré : toute la carte ouvre la fiche, le bouton Copier reste au-dessus. */}

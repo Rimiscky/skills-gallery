@@ -6,6 +6,7 @@ tool: Claude (HTML animé ou Remotion)
 format: vertical
 duration: 40
 tags: [lancement, app, typographie, vertical]
+variants: [after-effects]
 preview: /previews/lancement-app-motion-design.mp4
 updated: 2026-12-15
 notes: |
