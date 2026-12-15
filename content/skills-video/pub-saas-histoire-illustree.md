@@ -9,7 +9,7 @@ updated: 2026-12-15
 notes: |
   Écrit à partir d'images extraites de la vidéo de référence (sans le son) : le style de voix est une proposition, pas une copie de la référence.
   Format horizontal 16:9, pensé pour une page d'accueil ou une liste d'attente.
-  La voix de la référence est naturelle et humaine : le prompt la demande ainsi.
+  Rimiscky décrit la voix de la référence comme naturelle et humaine : le prompt la demande ainsi.
   La référence présente un outil qui détecte les arnaques par message : un escroc dans le noir, une victime à son bureau, puis l'analyse du produit.
   Les personnages sont le plus dur à obtenir en code : tu peux les générer en images à part (même palette) et ne faire animer que les décors et l'interface.
 ---
