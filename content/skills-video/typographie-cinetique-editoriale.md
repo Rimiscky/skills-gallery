@@ -7,7 +7,7 @@ tags: [typographie, voix off, conseil, vertical]
 preview: /previews/typographie-cinetique-editoriale.mp4
 updated: 2026-12-15
 notes: |
-  Écrit à partir d'images extraites de la vidéo de référence (sans le son).
+  Écrit à partir d'images extraites de la vidéo de référence (sans le son) : le style de voix est une proposition, pas une copie de la référence.
   Tout part du texte : colle ta voix off complète, une phrase par ligne, et laisse le prompt choisir une image par phrase.
   Les photos détourées peuvent être générées à part (fond transparent) et fournies en PNG.
 ---
@@ -40,5 +40,13 @@ STRUCTURE
 5. La méthode : trois conseils courts en liste à puces surlignée, puis une image par conseil.
 6. La chute : la dernière phrase en deux temps, le dernier mot dans une étiquette de couleur.
 7. Signature : [LOGO] et [NOM DU COMPTE], petits, centrés.
+
+VOIX OFF
+- Voix naturelle et humaine, [GENRE ET ÂGE DE LA VOIX], proche du micro, ton de confidence, comme un mentor qui donne un conseil.
+- Ton : lent et posé sur le constat, plus appuyé sur les conseils, une vraie pause avant la chute.
+- Débit : [DÉBIT, ex. posé, environ 150 mots par minute], avec de vraies respirations et de courtes pauses avant les mots importants.
+- À éviter : ton de publicité radio, voix robotique, lecture monotone, enthousiasme forcé.
+- Écris le texte de la voix off pour qu'il se dise à voix haute : phrases courtes, mots du quotidien, contractions de l'oral. Indique les pauses avec « … » et les mots à appuyer en majuscules.
+- Donne aussi une consigne de style en une phrase, prête à coller dans un générateur de voix (ElevenLabs ou autre).
 
 Rends d'abord un tableau : phrase, durée, texte à l'écran, illustration, transition. Écris le code quand je l'ai validé.

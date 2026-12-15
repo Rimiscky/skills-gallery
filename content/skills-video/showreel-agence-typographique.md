@@ -7,7 +7,7 @@ tags: [agence, showreel, typographie, chiffres]
 preview: /previews/showreel-agence-typographique.mp4
 updated: 2026-12-15
 notes: |
-  Écrit à partir d'images extraites de la vidéo de référence (sans le son).
+  Écrit à partir d'images extraites de la vidéo de référence (sans le son) : le style de voix est une proposition, pas une copie de la référence.
   Fournis les logos clients en SVG et 8 à 12 captures de réalisations : le mur final en a besoin.
   Le point de couleur est le fil rouge : il ne doit jamais quitter l'écran.
 ---
@@ -34,5 +34,13 @@ STRUCTURE
 7. Compteur visuel : une grille de petits carrés qui se multiplie (4, 64, 512…) pendant qu'un nombre grimpe jusqu'à [CHIFFRE CLÉ].
 8. Les carrés deviennent un mur incliné de captures de réalisations qui défile en diagonale. Texte dessous : « [CHIFFRE CLÉ] [LÉGENDE]. Le prochain, c'est le vôtre. »
 9. Final : le nom de l'agence s'écrit lettre par lettre, puis ses trois métiers et [URL].
+
+VOIX OFF (facultative, la vidéo peut aussi tourner sur la musique seule)
+- Voix naturelle et humaine, [GENRE ET ÂGE DE LA VOIX], assurée et détendue, comme le fondateur qui présente son agence sans lire de texte.
+- Ton : sobre, phrases très courtes calées sur les coupes, un léger sourire sur la dernière phrase.
+- Débit : [DÉBIT, ex. posé, environ 150 mots par minute], avec de vraies respirations et de courtes pauses avant les mots importants.
+- À éviter : ton de publicité radio, voix robotique, lecture monotone, enthousiasme forcé.
+- Écris le texte de la voix off pour qu'il se dise à voix haute : phrases courtes, mots du quotidien, contractions de l'oral. Indique les pauses avec « … » et les mots à appuyer en majuscules.
+- Donne aussi une consigne de style en une phrase, prête à coller dans un générateur de voix (ElevenLabs ou autre).
 
 Commence par le découpage plan par plan avec les durées. Écris le code quand je l'ai validé.

@@ -7,7 +7,7 @@ tags: [storytelling, freelance, voix off, vertical]
 preview: /previews/story-time-probleme-solution.mp4
 updated: 2026-12-15
 notes: |
-  Écrit à partir d'images extraites de la vidéo de référence (sans le son). L'aperçu montre la première minute.
+  Écrit à partir d'images extraites de la vidéo de référence (sans le son) : le style de voix est une proposition, pas une copie de la référence. L'aperçu montre la première minute.
   Format long (60 à 90 secondes) : découpe-le en chapitres et fais générer un chapitre à la fois.
   La référence raconte une perte d'argent par manque de contrat, puis offre un modèle de facture.
   Les objets filmés (téléphone, papier, billets) peuvent être des images générées à part et fournies en PNG.
@@ -46,5 +46,13 @@ STRUCTURE
 MOUVEMENT
 - Un plan toutes les 1 à 2 secondes, calé sur la voix. Zooms avant rapides vers le détail important, coupes nettes entre les fonds clairs et sombres.
 - Les objets réels bougent légèrement (caméra à l'épaule simulée), les éléments d'interface s'animent comme dans une vraie app.
+
+VOIX OFF
+- Voix naturelle et humaine, à la première personne : [GENRE ET ÂGE DE LA VOIX], celle de la personne qui a vécu l'histoire, pas d'un comédien.
+- Ton : sincère, un peu d'autodérision sur l'erreur, grave sur ce qu'elle a coûté, soulagé sur la solution.
+- Débit : [DÉBIT, ex. posé, environ 150 mots par minute], avec de vraies respirations et de courtes pauses avant les mots importants.
+- À éviter : ton de publicité radio, voix robotique, lecture monotone, enthousiasme forcé.
+- Écris le texte de la voix off pour qu'il se dise à voix haute : phrases courtes, mots du quotidien, contractions de l'oral. Indique les pauses avec « … » et les mots à appuyer en majuscules.
+- Donne aussi une consigne de style en une phrase, prête à coller dans un générateur de voix (ElevenLabs ou autre).
 
 Commence par un tableau : phrase de la voix off, durée, fond, ce qu'on voit, transition. Écris le code chapitre par chapitre quand je l'ai validé.

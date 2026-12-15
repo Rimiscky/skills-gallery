@@ -7,7 +7,7 @@ tags: [intro, logo, révélation, vertical]
 preview: /previews/intro-projecteur-services.mp4
 updated: 2026-12-15
 notes: |
-  Écrit à partir d'images extraites de la vidéo de référence (sans le son).
+  Écrit à partir d'images extraites de la vidéo de référence (sans le son) : le style de voix est une proposition, pas une copie de la référence.
   Format court (8 à 10 secondes) : parfait en ouverture d'un showreel ou en vidéo épinglée.
   Le faisceau est un simple masque en forme de triangle : demande un « clip-path » animé si le rendu est trop lourd.
 ---
@@ -31,5 +31,9 @@ MOUVEMENT
 5. Final : le faisceau s'ouvre à 180° et tout l'écran devient blanc. Le logo [LOGO] apparaît au centre avec un léger rebond et reste 2 secondes.
 
 Les mouvements du projecteur sont secs avec un amorti à l'arrivée. Le texte ne bouge pas : seule la lumière bouge.
+
+SON
+- Pas de voix off par défaut : un déclic d'interrupteur à chaque allumage du faisceau, un souffle à chaque balayage, une note tenue sur le logo.
+- Si je demande une voix : voix naturelle et humaine, [GENRE ET ÂGE DE LA VOIX], posée, qui dit seulement le nom de chaque service puis le nom de la marque.
 
 Donne-moi d'abord le découpage image par image de la séquence, puis le code.

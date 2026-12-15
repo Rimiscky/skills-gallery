@@ -7,8 +7,9 @@ tags: [saas, illustration, storytelling, horizontal]
 preview: /previews/pub-saas-histoire-illustree.mp4
 updated: 2026-12-15
 notes: |
-  Écrit à partir d'images extraites de la vidéo de référence (sans le son).
+  Écrit à partir d'images extraites de la vidéo de référence (sans le son) : le style de voix est une proposition, pas une copie de la référence.
   Format horizontal 16:9, pensé pour une page d'accueil ou une liste d'attente.
+  La voix de la référence est naturelle et humaine : le prompt la demande ainsi.
   La référence présente un outil qui détecte les arnaques par message : un escroc dans le noir, une victime à son bureau, puis l'analyse du produit.
   Les personnages sont le plus dur à obtenir en code : tu peux les générer en images à part (même palette) et ne faire animer que les décors et l'interface.
 ---
@@ -38,5 +39,13 @@ MOUVEMENT
 - Plans courts, de 1 à 2 secondes, avec des raccords par formes : le rond d'une bulle devient un bouton, un bord d'écran devient un volet.
 - Les personnages bougent peu : un clignement, une main, un sourcil. Ce sont les écrans, les bulles et le curseur qui portent l'action.
 - Lueur d'écran qui pulse légèrement dans les scènes sombres.
+
+VOIX OFF
+- Voix naturelle et humaine, comme quelqu'un qui raconte une histoire à un ami : [GENRE ET ÂGE DE LA VOIX], timbre chaleureux, légèrement grave, souriant sans en faire trop.
+- Ton : calme et un peu inquiet pendant la partie sur la menace, puis rassurant et confiant quand le produit arrive.
+- Débit : [DÉBIT, ex. posé, environ 150 mots par minute], avec de vraies respirations et de courtes pauses avant les mots importants.
+- À éviter : ton de publicité radio, voix robotique, lecture monotone, enthousiasme forcé.
+- Écris le texte de la voix off pour qu'il se dise à voix haute : phrases courtes, mots du quotidien, contractions de l'oral. Indique les pauses avec « … » et les mots à appuyer en majuscules.
+- Donne aussi une consigne de style en une phrase, prête à coller dans un générateur de voix (ElevenLabs ou autre).
 
 Commence par le storyboard plan par plan (durée, décor, action, texte à l'écran). Écris le code quand je l'ai validé.

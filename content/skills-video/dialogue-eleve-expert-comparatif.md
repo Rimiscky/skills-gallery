@@ -7,7 +7,7 @@ tags: [comparatif, dialogue, sous-titres, vertical]
 preview: /previews/dialogue-eleve-expert-comparatif.mp4
 updated: 2026-12-15
 notes: |
-  Écrit à partir d'images extraites de la vidéo de référence (sans le son).
+  Écrit à partir d'images extraites de la vidéo de référence (sans le son) : le style de voix est une proposition, pas une copie de la référence.
   Crée tes propres personnages : ne reprends pas ceux d'une série existante.
   Le format marche pour tout « A ou B ? » : deux outils, deux méthodes, deux offres.
   Pour les voix, génère deux voix distinctes à part, puis cale les sous-titres sur l'audio.
@@ -43,5 +43,13 @@ STRUCTURE
 
 DIALOGUE
 Écris d'abord le dialogue complet : répliques courtes, tutoiement, une idée par réplique, 110 à 130 mots au total. Pour chaque réplique, indique le chapitre, le schéma affiché et les mots à colorer.
+
+VOIX
+- Deux voix bien distinctes, naturelles et humaines, jamais caricaturales.
+- [PERSONNAGE ÉLÈVE] : voix jeune, curieuse, un peu hésitante, intonation montante sur les questions.
+- [PERSONNAGE EXPERT] : voix plus grave, sûre d'elle, pédagogue, avec une pointe d'humour.
+- Les répliques s'enchaînent comme une vraie conversation : réactions courtes (« Ah ! », « Donc… »), respirations, pas de blanc entre les deux.
+- À éviter : voix robotique, ton professoral, lecture monotone.
+- Donne pour chaque personnage une consigne de style en une phrase, prête à coller dans un générateur de voix (ElevenLabs ou autre).
 
 Montre-moi ce dialogue et la liste des schémas. Écris le code quand je l'ai validé.

@@ -7,7 +7,7 @@ tags: [pédagogie, analogie, dessin, vertical]
 preview: /previews/explainer-tableau-blanc.mp4
 updated: 2026-12-15
 notes: |
-  Écrit à partir d'images extraites de la vidéo de référence (sans le son).
+  Écrit à partir d'images extraites de la vidéo de référence (sans le son) : le style de voix est une proposition, pas une copie de la référence.
   La référence explique une API avec l'analogie du restaurant : toi, le serveur, la cuisine.
   L'analogie fait tout le travail : choisis-la avant de lancer le prompt, ou laisse la variable pour en demander trois.
 ---
@@ -39,6 +39,11 @@ STRUCTURE
 7. Conclusion : une phrase manuscrite en haut de la page, [PHRASE À RETENIR], puis toute la page se rallume pendant deux secondes.
 
 VOIX OFF
-Écris aussi le texte de la voix off, phrase par phrase, avec le moment où chaque dessin démarre. Phrases courtes, tutoiement, aucun jargon avant que l'analogie soit posée.
+- Voix naturelle et humaine, [GENRE ET ÂGE DE LA VOIX], ton de quelqu'un qui explique à un ami avec un stylo et une feuille : simple, souriant, jamais professoral.
+- Débit : [DÉBIT, ex. posé, environ 150 mots par minute], avec de vraies respirations et de courtes pauses avant les mots importants.
+- À éviter : ton de publicité radio, voix robotique, lecture monotone, enthousiasme forcé.
+- Écris le texte de la voix off pour qu'il se dise à voix haute : phrases courtes, mots du quotidien, contractions de l'oral. Indique les pauses avec « … » et les mots à appuyer en majuscules.
+- Donne aussi une consigne de style en une phrase, prête à coller dans un générateur de voix (ElevenLabs ou autre).
+- Donne le texte phrase par phrase, avec le moment où chaque dessin démarre. Tutoiement, aucun jargon avant que l'analogie soit posée.
 
 Commence par me proposer l'analogie et le plan des rangées. Écris le code seulement quand je l'ai validé.

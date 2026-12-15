@@ -7,7 +7,7 @@ tags: [lancement, app, typographie, vertical]
 preview: /previews/lancement-app-motion-design.mp4
 updated: 2026-12-15
 notes: |
-  Écrit à partir d'images extraites de la vidéo de référence (sans le son).
+  Écrit à partir d'images extraites de la vidéo de référence (sans le son) : le style de voix est une proposition, pas une copie de la référence.
   Donne les vraies captures de l'app si tu en as : le rendu des écrans sera plus fidèle.
   Demande d'abord le storyboard seul, valide-le, puis demande le code.
 ---
@@ -34,5 +34,13 @@ STRUCTURE
 7. Appel à l'action : [APPEL À L'ACTION], dans un bouton en pilule sur lequel un curseur vient cliquer.
 
 À ÉVITER : dégradés multicolores, ombres lourdes, plus de deux lignes de texte à l'écran, plans fixes de plus de deux secondes.
+
+VOIX OFF (facultative, la vidéo peut aussi tourner sur la musique seule)
+- Voix naturelle et humaine, [GENRE ET ÂGE DE LA VOIX], énergique et complice, comme une amie qui te montre une app qu'elle adore.
+- Ton : rythmé, une phrase par plan, jamais plus de huit mots.
+- Débit : [DÉBIT, ex. posé, environ 150 mots par minute], avec de vraies respirations et de courtes pauses avant les mots importants.
+- À éviter : ton de publicité radio, voix robotique, lecture monotone, enthousiasme forcé.
+- Écris le texte de la voix off pour qu'il se dise à voix haute : phrases courtes, mots du quotidien, contractions de l'oral. Indique les pauses avec « … » et les mots à appuyer en majuscules.
+- Donne aussi une consigne de style en une phrase, prête à coller dans un générateur de voix (ElevenLabs ou autre).
 
 Commence par me proposer le storyboard plan par plan (durée, texte à l'écran, animation). Écris le code seulement quand je l'ai validé.
