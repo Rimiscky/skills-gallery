@@ -18,12 +18,56 @@ function normalize(value: string) {
   return value.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase()
 }
 
+function Chips({
+  label,
+  all,
+  options,
+  value,
+  onChange,
+  capitalize = false,
+}: {
+  label: string
+  all: string
+  options: string[]
+  value: string | null
+  onChange: (value: string | null) => void
+  capitalize?: boolean
+}) {
+  return (
+    <div className="flex flex-wrap gap-1.5" role="group" aria-label={label}>
+      {[null, ...options].map((option) => (
+        <button
+          key={option ?? "all"}
+          type="button"
+          aria-pressed={value === option}
+          onClick={() => onChange(option)}
+          className={cn(
+            "rounded-full border px-3 py-1 text-xs transition-colors",
+            capitalize && "first-letter:uppercase",
+            value === option
+              ? "border-transparent bg-primary text-primary-foreground"
+              : "text-muted-foreground hover:bg-accent hover:text-foreground",
+          )}
+        >
+          {option ?? all}
+        </button>
+      ))}
+    </div>
+  )
+}
+
 export function Gallery({ entries, showKind = false }: { entries: Entry[]; showKind?: boolean }) {
   const [query, setQuery] = useState("")
   const [category, setCategory] = useState<string | null>(null)
+  const [format, setFormat] = useState<string | null>(null)
 
   const categories = useMemo(
     () => [...new Set(entries.map((e) => e.category))].sort((a, b) => a.localeCompare(b, "fr")),
+    [entries],
+  )
+
+  const formats = useMemo(
+    () => [...new Set(entries.flatMap((e) => (e.format ? [e.format] : [])))].sort(),
     [entries],
   )
 
@@ -31,13 +75,14 @@ export function Gallery({ entries, showKind = false }: { entries: Entry[]; showK
     const q = normalize(query.trim())
     return entries.filter((entry) => {
       if (category && entry.category !== category) return false
+      if (format && entry.format !== format) return false
       if (!q) return true
       const haystack = normalize(
-        [entry.title, entry.description, entry.category, entry.tool ?? "", ...entry.tags, entry.body].join(" "),
+        [entry.title, entry.description, entry.category, entry.tool ?? "", entry.format ?? "", ...entry.tags, entry.body].join(" "),
       )
       return q.split(/\s+/).every((word) => haystack.includes(word))
     })
-  }, [entries, query, category])
+  }, [entries, query, category, format])
 
   return (
     <div>
@@ -57,27 +102,14 @@ export function Gallery({ entries, showKind = false }: { entries: Entry[]; showK
           />
         </label>
         {categories.length > 1 && (
-          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filtrer par catégorie">
-            {[null, ...categories].map((cat) => (
-              <button
-                key={cat ?? "all"}
-                type="button"
-                aria-pressed={category === cat}
-                onClick={() => setCategory(cat)}
-                className={cn(
-                  "rounded-full border px-3 py-1 text-xs transition-colors",
-                  category === cat
-                    ? "border-transparent bg-primary text-primary-foreground"
-                    : "text-muted-foreground hover:bg-accent hover:text-foreground",
-                )}
-              >
-                {cat ?? "Toutes"}
-              </button>
-            ))}
-          </div>
+          <Chips label="Filtrer par catégorie" all="Toutes" options={categories} value={category} onChange={setCategory} />
         )}
       </div>
-
+      {formats.length > 1 && (
+        <div className="-mt-3 mb-6">
+          <Chips label="Filtrer par format" all="Tous les formats" options={formats} value={format} onChange={setFormat} capitalize />
+        </div>
+      )}
       {visible.length === 0 ? (
         <p className="rounded-xl border border-dashed p-10 text-center text-sm text-muted-foreground">
           {entries.length === 0 ? "Aucune fiche pour l'instant." : "Aucun résultat pour cette recherche."}
@@ -104,6 +136,11 @@ export function Gallery({ entries, showKind = false }: { entries: Entry[]; showK
                   <span className="rounded-full bg-secondary px-2 py-0.5 text-secondary-foreground">
                     {entry.category}
                   </span>
+                  {(entry.format || entry.duration) && (
+                    <span className="rounded-full border px-2 py-0.5 text-muted-foreground first-letter:uppercase">
+                      {[entry.format, entry.duration].filter(Boolean).join(" · ")}
+                    </span>
+                  )}
                   {entry.tool && <span className="text-muted-foreground">· {entry.tool}</span>}
                 </div>
                 <h2 className="font-medium">

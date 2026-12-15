@@ -3,6 +3,8 @@ title: Intro au projecteur qui révèle les services
 description: Écran noir, un petit projecteur balaie le cadre et son faisceau dévoile chaque service, puis le logo.
 category: Intro et logo
 tool: Claude (HTML animé ou Remotion)
+format: vertical
+duration: 9
 tags: [intro, logo, révélation, vertical]
 preview: /previews/intro-projecteur-services.mp4
 updated: 2026-12-15

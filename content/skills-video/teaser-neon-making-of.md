@@ -3,6 +3,8 @@ title: Teaser produit néon avec making-of en écran partagé
 description: Teaser de 20 secondes pour un produit tech, bleu lumineux sur fond nuit, montré au-dessus de sa propre timeline d'animation.
 category: Publicité produit
 tool: Claude (HTML animé ou Remotion)
+format: vertical
+duration: 20
 tags: [teaser, néon, données, making-of, vertical]
 preview: /previews/teaser-neon-making-of.mp4
 updated: 2026-12-15

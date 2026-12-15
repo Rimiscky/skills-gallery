@@ -25,6 +25,8 @@ Le plus simple est de copier [`content/_modele.md`](content/_modele.md). L'en-t�
 | `description` | non | Une phrase sous le titre |
 | `category` | non | Filtre par catégorie (sinon « Divers ») |
 | `tool` | non | Outil ou modèle visé : Veo 3, Kling, Sora, Claude… |
+| `format` | non | `vertical`, `horizontal` ou `carré` : affiché sur la carte, sert au filtre par format |
+| `duration` | non | Durée de la vidéo produite, en secondes |
 | `tags` | non | Liste de mots-clés, aussi utilisés par la recherche |
 | `preview` | non | Image ou vidéo d'aperçu (`/previews/x.mp4` dans `public/`, ou une URL) |
 | `notes` | non | Conseils affichés sous le texte, non copiés |

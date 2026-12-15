@@ -3,6 +3,8 @@ title: Story time problème puis solution, en motion design
 description: Une anecdote racontée à la première personne, illustrée plan par plan avec des textures variées, qui mène à une ressource offerte.
 category: Motion design
 tool: Claude (HTML animé ou Remotion)
+format: vertical
+duration: 90
 tags: [storytelling, freelance, voix off, vertical]
 preview: /previews/story-time-probleme-solution.mp4
 updated: 2026-12-15

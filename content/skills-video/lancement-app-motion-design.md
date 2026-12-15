@@ -3,6 +3,8 @@ title: Vidéo de lancement d'app en motion design
 description: Vidéo verticale typographique à deux couleurs qui présente une app, de l'accroche à l'appel à l'action.
 category: Motion design
 tool: Claude (HTML animé ou Remotion)
+format: vertical
+duration: 40
 tags: [lancement, app, typographie, vertical]
 preview: /previews/lancement-app-motion-design.mp4
 updated: 2026-12-15

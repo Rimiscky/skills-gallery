@@ -3,6 +3,8 @@ title: Typographie cinétique éditoriale sur voix off
 description: Un texte de conseil illustré phrase par phrase, fond blanc, une couleur d'accent, photos détourées et petits éléments d'interface.
 category: Motion design
 tool: Claude (HTML animé ou Remotion)
+format: vertical
+duration: 25
 tags: [typographie, voix off, conseil, vertical]
 preview: /previews/typographie-cinetique-editoriale.mp4
 updated: 2026-12-15

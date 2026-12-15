@@ -41,6 +41,8 @@ export default async function EntryPage({ params }: PageProps<"/[kind]/[slug]">)
           <p className="mb-1 text-sm text-muted-foreground">
             {entry.category}
             {entry.tool && ` · ${entry.tool}`}
+            {entry.format && ` · format ${entry.format}`}
+            {entry.duration && ` · ${entry.duration}`}
           </p>
           <h1 className="text-3xl font-semibold tracking-tight">{entry.title}</h1>
           {entry.description && <p className="mt-2 text-muted-foreground">{entry.description}</p>}

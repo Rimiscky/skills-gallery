@@ -3,6 +3,8 @@ title: Comparatif expliqué en dialogue élève et expert
 description: Deux personnages dessinés discutent, un schéma en 3D isométrique illustre chaque réponse et les sous-titres défilent mot par mot.
 category: Explication
 tool: Claude (HTML animé ou Remotion)
+format: vertical
+duration: 50
 tags: [comparatif, dialogue, sous-titres, vertical]
 preview: /previews/dialogue-eleve-expert-comparatif.mp4
 updated: 2026-12-15

@@ -3,6 +3,8 @@ title: Vidéo explicative dessinée sur tableau blanc
 description: Un concept expliqué par une analogie, dessiné au stylo sur une seule grande page qui se remplit de haut en bas.
 category: Explication
 tool: Claude (HTML animé ou Remotion)
+format: vertical
+duration: 60
 tags: [pédagogie, analogie, dessin, vertical]
 preview: /previews/explainer-tableau-blanc.mp4
 updated: 2026-12-15

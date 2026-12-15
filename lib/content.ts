@@ -29,6 +29,9 @@ export function isKind(value: string): value is Kind {
   return value in KINDS
 }
 
+export const FORMATS = ["vertical", "horizontal", "carré"] as const
+export type Format = (typeof FORMATS)[number]
+
 export type Entry = {
   kind: Kind
   slug: string
@@ -38,6 +41,10 @@ export type Entry = {
   tags: string[]
   /** Outil ou modèle visé (ex. « Veo 3 », « Claude »). */
   tool?: string
+  /** Orientation de la vidéo produite. */
+  format?: Format
+  /** Durée de la vidéo produite, affichée telle quelle (ex. « 30 s »). */
+  duration?: string
   /** Image ou vidéo d'aperçu : chemin dans public/ (ex. /previews/x.mp4) ou URL. */
   preview?: string
   /** Conseils d'utilisation affichés sous le texte, non copiés. */
@@ -71,6 +78,12 @@ function readKind(kind: Kind): Entry[] {
       const file = `content/${kind}/${name}`
       const { data, content } = matter(fs.readFileSync(path.join(dir, name), "utf8"))
       const tags = Array.isArray(data.tags) ? data.tags.map(String) : []
+      const format = asString(data.format, "format", file)?.toLowerCase()
+      if (format && !FORMATS.includes(format as Format)) {
+        throw new Error(`${file} : « format » doit valoir ${FORMATS.join(", ")}.`)
+      }
+      // Un nombre seul est lu comme des secondes : « duration: 30 » donne « 30 s ».
+      const duration = typeof data.duration === "number" ? `${data.duration} s` : asString(data.duration, "duration", file)
       return {
         kind,
         slug: name.replace(/\.md$/, ""),
@@ -79,6 +92,8 @@ function readKind(kind: Kind): Entry[] {
         category: asString(data.category, "category", file) ?? "Divers",
         tags,
         tool: asString(data.tool, "tool", file),
+        format: format as Format | undefined,
+        duration,
         preview: asString(data.preview, "preview", file),
         notes: asString(data.notes, "notes", file),
         updated: asString(data.updated, "updated", file),

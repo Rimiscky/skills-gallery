@@ -3,6 +3,8 @@ title: Showreel d'agence en typographie cinétique
 description: Présentation d'agence en 30 secondes, tout en texte, avec un chiffre fort, les logos clients et un mur de réalisations.
 category: Motion design
 tool: Claude (HTML animé ou Remotion)
+format: vertical
+duration: 30
 tags: [agence, showreel, typographie, chiffres]
 preview: /previews/showreel-agence-typographique.mp4
 updated: 2026-12-15

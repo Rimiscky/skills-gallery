@@ -3,6 +3,8 @@ title: Film de lancement de plateforme, avant puis après
 description: Vidéo horizontale qui ouvre sur la galère d'avant en noir et blanc, puis déroule les fonctions de la plateforme en vert néon sur noir et blanc.
 category: Publicité produit
 tool: Claude (HTML animé ou Remotion)
+format: horizontal
+duration: 55
 tags: [lancement, plateforme, interface, horizontal]
 preview: /previews/film-lancement-plateforme.mp4
 updated: 2026-12-15

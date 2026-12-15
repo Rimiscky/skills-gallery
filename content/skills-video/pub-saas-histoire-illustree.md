@@ -3,6 +3,8 @@ title: Pub SaaS en histoire illustrée, du méchant au produit
 description: Mini-film horizontal en aplats de deux couleurs qui met en scène une menace, sa victime, puis le produit qui la protège.
 category: Publicité produit
 tool: Claude (HTML animé ou Remotion)
+format: horizontal
+duration: 30
 tags: [saas, illustration, storytelling, horizontal]
 preview: /previews/pub-saas-histoire-illustree.mp4
 updated: 2026-12-15
